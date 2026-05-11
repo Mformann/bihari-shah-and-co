@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html class="light" lang="en">
+<head>
+    <meta charset="utf-8"/>
+    <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+    <title>Bihari Shah & Co. | Leadership & Strategy</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <script src="assets/js/tailwind-config.js"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Hanken+Grotesk:wght@700&family=Inter:wght@400;600&display=swap" rel="stylesheet"/>
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body class="bg-background text-on-surface font-body-md selection:bg-secondary-container selection:text-on-secondary-container">
+    
+    <!-- Top Navigation -->
+    <header class="sticky top-0 w-full z-50 bg-surface/80 backdrop-blur-xl border-b border-outline-variant/10 shadow-[0_10px_30px_rgba(7,27,68,0.04)]">
+        <div class="max-w-container-max mx-auto flex justify-between items-center h-20 px-margin-mobile md:px-margin-desktop">
+            <div class="font-bold tracking-tight text-primary" style="font-family: 'Inter', sans-serif; font-size: 18px; letter-spacing: -0.01em;">Bihari Shah <span style="font-weight:300">&amp;</span> Co.</div>
+            <nav class="hidden xl:flex items-center gap-6">
+                <a class="font-label-caps text-label-caps text-on-surface-variant hover:text-primary transition-colors" href="home.html">Home</a>
+                <a class="font-label-caps text-label-caps text-secondary border-b-2 border-secondary pb-1" href="index.html">About Us</a>
+                
+                <!-- Services Dropdown -->
+                <div class="relative group">
+                    <button class="font-label-caps text-label-caps text-on-surface-variant hover:text-primary transition-colors flex items-center gap-1 pb-1 border-b-2 border-transparent">
+                        Services <span class="material-symbols-outlined text-[16px]">expand_more</span>
+                    </button>
+                    <div class="absolute top-full left-0 mt-1 w-64 bg-surface glass-card rounded-xl shadow-xl opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-300 transform origin-top scale-95 group-hover:scale-100 flex flex-col py-2 border border-outline-variant/10 z-50">
+                        <a href="#" class="px-4 py-2 text-sm text-on-surface hover:bg-surface-container-low hover:text-secondary-fixed transition-colors">Direct Taxation</a>
+                        <a href="#" class="px-4 py-2 text-sm text-on-surface hover:bg-surface-container-low hover:text-secondary-fixed transition-colors">Corporate Financial</a>
+                        <a href="#" class="px-4 py-2 text-sm text-on-surface hover:bg-surface-container-low hover:text-secondary-fixed transition-colors">Corporate Law</a>
+                        <a href="#" class="px-4 py-2 text-sm text-on-surface hover:bg-surface-container-low hover:text-secondary-fixed transition-colors">Auditing & Assurance</a>
+                        <a href="#" class="px-4 py-2 text-sm text-on-surface hover:bg-surface-container-low hover:text-secondary-fixed transition-colors">Business Advisory</a>
+                        <a href="#" class="px-4 py-2 text-sm text-on-surface hover:bg-surface-container-low hover:text-secondary-fixed transition-colors">Accounting Services</a>
+                        <a href="#" class="px-4 py-2 text-sm text-on-surface hover:bg-surface-container-low hover:text-secondary-fixed transition-colors">BPO</a>
+                        <a href="#" class="px-4 py-2 text-sm text-on-surface hover:bg-surface-container-low hover:text-secondary-fixed transition-colors">Gujarat Vat & Service Tax</a>
+                    </div>
+                </div>
+
+                <a class="font-label-caps text-label-caps text-on-surface-variant hover:text-primary transition-colors" href="clients.html">Clients</a>
+                <a class="font-label-caps text-label-caps text-on-surface-variant hover:text-primary transition-colors" href="insights.html">Insights</a>
+                
+                <!-- Knowledge Bank Mega Menu -->
+                <div class="relative group">
+                    <button class="font-label-caps text-label-caps text-on-surface-variant hover:text-primary transition-colors flex items-center gap-1 pb-1 border-b-2 border-transparent">
+                        Knowledge Bank <span class="material-symbols-outlined text-[16px]">expand_more</span>
+                    </button>
+                    <!-- Mega menu dropdown -->
+                    <div class="absolute top-full -left-48 lg:-left-64 mt-1 w-[600px] lg:w-[800px] bg-surface glass-card rounded-xl shadow-xl opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-300 transform origin-top scale-95 group-hover:scale-100 p-6 border border-outline-variant/10 z-50 grid grid-cols-3 gap-6">
+                        
+                        <div>
+                            <h5 class="font-label-caps text-primary border-b border-outline-variant/20 pb-2 mb-3">Calculators</h5>
+                            <ul class="space-y-2">
+                                <li><a href="#" class="text-sm text-on-surface-variant hover:text-secondary transition-colors block">GST Calculators</a></li>
+                                <li><a href="#" class="text-sm text-on-surface-variant hover:text-secondary transition-colors block">Tax & TDS Calculators</a></li>
+                                <li><a href="#" class="text-sm text-on-surface-variant hover:text-secondary transition-colors block">Loan Calculators (EMI)</a></li>
+                                <li><a href="#" class="text-sm text-on-surface-variant hover:text-secondary transition-colors block">RERA Calculators</a></li>
+                                <li><a href="#" class="text-sm text-on-surface-variant hover:text-secondary transition-colors block">Profit & Net Worth</a></li>
+                            </ul>
+                        </div>
+                        
+                        <div>
+                            <h5 class="font-label-caps text-primary border-b border-outline-variant/20 pb-2 mb-3">Bulletins</h5>
+                            <ul class="space-y-2">
+                                <li><a href="#" class="text-sm text-on-surface-variant hover:text-secondary transition-colors block">RBI & SEBI</a></li>
+                                <li><a href="#" class="text-sm text-on-surface-variant hover:text-secondary transition-colors block">Income Tax & GST</a></li>
+                                <li><a href="#" class="text-sm text-on-surface-variant hover:text-secondary transition-colors block">Corporate Law & FEMA</a></li>
+                                <li><a href="#" class="text-sm text-on-surface-variant hover:text-secondary transition-colors block">State VAT Updates</a></li>
+                            </ul>
+                        </div>
+                        
+                        <div>
+                            <h5 class="font-label-caps text-primary border-b border-outline-variant/20 pb-2 mb-3">Legal Resources</h5>
+                            <ul class="space-y-2">
+                                <li><a href="#" class="text-sm text-on-surface-variant hover:text-secondary transition-colors block">Acts & Rules</a></li>
+                                <li><a href="#" class="text-sm text-on-surface-variant hover:text-secondary transition-colors block">Forms (IT, ROC, GST)</a></li>
+                                <li><a href="#" class="text-sm text-on-surface-variant hover:text-secondary transition-colors block">Compliance Utilities</a></li>
+                                <li><a href="#" class="text-sm text-on-surface-variant hover:text-secondary transition-colors block">Tax Rate Tables</a></li>
+                                <li><a href="#" class="text-sm text-on-surface-variant hover:text-secondary transition-colors block">Important Links</a></li>
+                            </ul>
+                        </div>
+
+                    </div>
+                </div>
+
+                <a class="font-label-caps text-label-caps text-on-surface-variant hover:text-primary transition-colors" href="careers.html">Careers</a>
+                <a class="font-label-caps text-label-caps text-on-surface-variant hover:text-primary transition-colors" href="admin.html">Admin</a>
+            </nav>
+            <div class="flex items-center gap-6">
+                <button class="hidden lg:flex items-center gap-2 px-6 py-3 bg-primary text-on-primary font-label-caps text-label-caps rounded-lg hover:bg-primary-container transition-all active:scale-95 duration-200">
+                    Talk to Expert
+                </button>
+                <button class="md:hidden">
+                    <span class="material-symbols-outlined">menu</span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section: Legacy & Vision -->
+        <section class="relative py-section-padding overflow-hidden">
+            <div class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop grid grid-cols-1 md:grid-cols-12 gap-gutter items-center">
+                <div class="md:col-span-7">
+                    <span class="font-label-caps text-label-caps text-secondary mb-4 block">OUR LEGACY & VISION</span>
+                    <h1 class="font-display-lg text-display-lg-mobile md:text-display-lg text-primary mb-8">Decades of Trust, Driven by <span class="text-secondary italic">Future Innovation.</span></h1>
+                    <p class="font-body-lg text-body-lg text-on-surface-variant max-w-xl">Founded on the principles of absolute integrity and strategic precision, Bihari Shah & Co. has evolved from a traditional accounting practice into a premier global advisory firm for high-net-worth individuals and corporate visionaries.</p>
+                </div>
+                <div class="md:col-span-5 relative mt-12 md:mt-0">
+                    <div class="aspect-[4/5] rounded-xl overflow-hidden glass-card p-2">
+                        <img class="w-full h-full object-cover rounded-lg" data-alt="A luxurious and minimalist high-end office lobby with expansive marble flooring and large floor-to-ceiling glass windows. The lighting is soft and natural, emphasizing a bright, professional environment with clean lines and sophisticated furniture. The architectural style reflects modern corporate elegance and institutional stability, using a palette of whites and soft grays." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBluSdb0_HV3zBqhSTeFhOVbqAQRfEoZo_svm-AczBNtLS1v0fLo1GZh8y0XNKyD0D_EjghstLxgjKjlQOnPO-hAO-rwJeoHfUqqI0uljiTYi6IQxNc19F57xA2JCQgbDb8n_HAX9LXkN-_1BTYZ4UBR8c7tZtkfrh4JmMREn2LTcXTwjjyPuzk_IMUUI1SlK0TNsxs3AU_F-TLw7crntPfQF3L89JDq0ivnk3_Vx9EnqY6YMrVokyTzwkccA03ZSAkWkOD41WMYvnE"/>
+                    </div>
+                    <div class="absolute -bottom-10 -left-10 glass-card p-8 rounded-xl hidden md:block">
+                        <div class="text-primary font-headline-sm text-headline-sm">40+ Years</div>
+                        <div class="font-label-caps text-label-caps text-on-surface-variant">OF UNWAVERING EXCELLENCE</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Executive Showcase Section -->
+        <section class="py-section-padding bg-surface-container-low">
+            <div class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop">
+                <div class="text-center mb-24">
+                    <span class="font-label-caps text-label-caps text-secondary mb-2 block">LEADERSHIP</span>
+                    <h2 class="font-headline-md text-headline-md text-primary">The Strategic Architects</h2>
+                </div>
+                <div class="grid grid-cols-1 lg:grid-cols-2 gap-20">
+                    <!-- Hardik Shah -->
+                    <div class="flex flex-col md:flex-row gap-10 items-start">
+                        <div class="w-full md:w-1/2 aspect-[3/4] rounded-xl overflow-hidden shadow-2xl">
+                            <img class="w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-700" data-alt="A professional portrait of a senior executive male in a tailored navy blue suit, standing in a brightly lit modern office setting with blurred glass partitions in the background. The aesthetic is sharp, clean, and high-end, conveying leadership and professional authority through soft, cinematic lighting and high-contrast composition." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDk1jXL1GmH8kYAxOGGo9oEnAaU896n9_btWTOjo3_fiu8rdzcPcagdobHXuS-byXJD2BI58PXZFbdJTKnT4IfXwhGUrCEd2AjREgXMIwUbqwhlT5fQ7Q12VgL8DSxQpP201vVhHGSIdPfJzQllAIKxaJjgzGi-MMqvzTt9vVy1PY8qQzUSiPdgg5Wqbkem2lufaIxvOLVqJmaJZ1JPDF3KkMtkMTLcabeLLWf2Wu0zY9h81kN8oz3h6nQEHNDH1WW7JNm5q1raKEoM"/>
+                        </div>
+                        <div class="w-full md:w-1/2">
+                            <h3 class="font-headline-sm text-headline-sm text-primary mb-1">Hardik Shah</h3>
+                            <p class="font-label-caps text-label-caps text-secondary mb-6">MANAGING PARTNER</p>
+                            <p class="font-body-md text-body-md text-on-surface-variant mb-6 leading-relaxed">With over two decades of experience in cross-border taxation and corporate structuring, Hardik leads the firm's strategic expansion. His visionary approach integrates traditional compliance with modern fintech solutions.</p>
+                            <div class="flex gap-4">
+                                <a class="w-10 h-10 rounded-full border border-outline-variant flex items-center justify-center text-on-surface-variant hover:bg-primary hover:text-on-primary transition-all" href="#">
+                                    <span class="material-symbols-outlined text-[18px]">share</span>
+                                </a>
+                                <a class="w-10 h-10 rounded-full border border-outline-variant flex items-center justify-center text-on-surface-variant hover:bg-primary hover:text-on-primary transition-all" href="#">
+                                    <span class="material-symbols-outlined text-[18px]">mail</span>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Vishrut Shah -->
+                    <div class="flex flex-col md:flex-row gap-10 items-start">
+                        <div class="w-full md:w-1/2 aspect-[3/4] rounded-xl overflow-hidden shadow-2xl md:order-2">
+                            <img class="w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-700" data-alt="A premium executive portrait of a younger male leader in a high-end charcoal gray suit. He is positioned in a sophisticated library-style office with warm accent lighting and mahogany bookshelves in the soft-focus background. The image exudes intellectual confidence and modern advisory expertise, with a sharp focus on the subject's professional demeanor." src="https://lh3.googleusercontent.com/aida-public/AB6AXuD-mNBHRal8uhzeFQnqRvaJmAkTlOTtiq7qWFh8oDJtZskICB-BuIJqCSW-a5OdvTwaNPhZNXwgSeghuywj-XeuFzMvGRDqKEwM1s0-mWP2GDBOMiz8GXsqZxOyFwBnHpyxaTRYJzQu3ob-YV5jY3DRQL_5_fpS62NDvJrvNn6VU5EFqd4O_cDYjQftUNaZPHsz7Ewcv9V5Qf1zwFMZcNoV_H2ICahpwqHuBus2_0AGhAwHD3oPGPa6bvDdxHIu9H-dEVv09omSxI3G"/>
+                        </div>
+                        <div class="w-full md:w-1/2 md:order-1 md:text-right">
+                            <h3 class="font-headline-sm text-headline-sm text-primary mb-1">Vishrut Shah</h3>
+                            <p class="font-label-caps text-label-caps text-secondary mb-6">SENIOR PARTNER, ADVISORY</p>
+                            <p class="font-body-md text-body-md text-on-surface-variant mb-6 leading-relaxed">Vishrut specializes in wealth management for ultra-high-net-worth families. His expertise in private equity and trust formation has secured the legacies of some of the region's most prominent industrial houses.</p>
+                            <div class="flex gap-4 md:justify-end">
+                                <a class="w-10 h-10 rounded-full border border-outline-variant flex items-center justify-center text-on-surface-variant hover:bg-primary hover:text-on-primary transition-all" href="#">
+                                    <span class="material-symbols-outlined text-[18px]">share</span>
+                                </a>
+                                <a class="w-10 h-10 rounded-full border border-outline-variant flex items-center justify-center text-on-surface-variant hover:bg-primary hover:text-on-primary transition-all" href="#">
+                                    <span class="material-symbols-outlined text-[18px]">mail</span>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Values / Strategic Bento Grid -->
+        <section class="py-section-padding">
+            <div class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop">
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-gutter">
+                    <div class="md:col-span-2 glass-card p-12 rounded-xl flex flex-col justify-center border-l-4 border-secondary">
+                        <h2 class="font-headline-md text-headline-md text-primary mb-6">Our Future-Focused Philosophy</h2>
+                        <p class="font-body-lg text-body-lg text-on-surface-variant">We believe that professional advice should not just react to the present, but anticipate the future. Our integrated approach combines the safety of traditional principles with the velocity of digital advancement.</p>
+                    </div>
+                    <div class="bg-primary text-on-primary p-12 rounded-xl flex flex-col items-center text-center justify-center">
+                        <span class="material-symbols-outlined text-[48px] mb-6 text-secondary-fixed">shield</span>
+                        <h3 class="font-headline-sm text-headline-sm mb-4">Institutional Trust</h3>
+                        <p class="font-body-md opacity-80">Rigid ethical frameworks that protect your capital and your reputation.</p>
+                    </div>
+                    <div class="bg-surface-container-high p-12 rounded-xl">
+                        <span class="material-symbols-outlined text-[32px] mb-6 text-primary">analytics</span>
+                        <h3 class="font-headline-sm text-headline-sm text-primary mb-4">Precision Analytics</h3>
+                        <p class="font-body-md text-on-surface-variant">Data-driven insights tailored to the unique complexities of your portfolio.</p>
+                    </div>
+                    <div class="md:col-span-2 relative h-[300px] rounded-xl overflow-hidden group">
+                        <img class="w-full h-full object-cover transition-transform duration-1000 group-hover:scale-105" data-alt="An ultra-modern skyscraper facade with geometric glass patterns reflecting a clear blue sky. The architectural style is minimalist and futuristic, emphasizing verticality and light. The lighting is high-contrast and bright, creating a clean, institutional aesthetic that represents modern financial power and corporate stability." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCDb6Zgx20QGuxA7e-zrdh0n3ugbsdxZb662O2Kq32vPr05D-exeknYO_nLpXLyy4SsUMk3-3ErmQaaqk5c9E5ZWzYqjUtjyIeU6g6Uo76HIZ6aNEvWYo22EjWeZK_DkJPlNdH29yG6o_F99zY3Q0no5d6HABlVxaezTap9w3s8mQ7pKkuag6u0RS_uP6hdffAljTDdDL7XeJVOHt2tTmwYCmrLH_EkThAWypl05esaYq3ku_16bOni4siXqoZufbEcIypywNaYgxOA"/>
+                        <div class="absolute inset-0 bg-gradient-to-t from-primary/80 to-transparent flex items-end p-12">
+                            <div class="text-on-primary">
+                                <h4 class="font-headline-sm text-headline-sm">Global Perspective</h4>
+                                <p class="font-body-md opacity-80">Navigating complex international markets with localized expertise.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Testimonials Section -->
+        <section class="py-section-padding bg-background relative">
+            <div class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop text-center">
+                <span class="material-symbols-outlined text-[64px] text-secondary opacity-20 mb-8">format_quote</span>
+                <div class="max-w-3xl mx-auto">
+                    <p class="font-headline-md text-headline-md text-primary mb-12 italic leading-relaxed">
+                        "Bihari Shah & Co. has been instrumental in our corporate restructuring. Their ability to blend deep regulatory knowledge with a forward-thinking business outlook is unparalleled in the advisory space."
+                    </p>
+                    <div class="flex items-center justify-center gap-4">
+                        <div class="w-12 h-12 rounded-full bg-surface-container-highest flex items-center justify-center font-label-caps text-label-caps text-primary">
+                            SM
+                        </div>
+                        <div class="text-left">
+                            <div class="font-label-caps text-label-caps text-primary">SIDDHARTH MEHTA</div>
+                            <div class="text-[12px] text-on-surface-variant opacity-70">CEO, NEXGEN TECHNOLOGIES</div>
+                        </div>
+                    </div>
+                </div>
+                <!-- Logos of trust -->
+                <div class="mt-24 flex flex-wrap justify-center items-center gap-16 grayscale opacity-40">
+                    <span class="font-headline-sm text-headline-sm tracking-widest">FORBES</span>
+                    <span class="font-headline-sm text-headline-sm tracking-widest">DELOITTE</span>
+                    <span class="font-headline-sm text-headline-sm tracking-widest">GS</span>
+                    <span class="font-headline-sm text-headline-sm tracking-widest">HSBC</span>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer Section -->
+    <footer class="w-full bg-primary border-t border-white/5">
+        <div class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop py-section-padding">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-12 mb-20">
+                <div class="md:col-span-2">
+                    <div class="font-bold text-on-primary mb-6" style="font-family: 'Inter', sans-serif; font-size: 22px; letter-spacing: -0.01em;">Bihari Shah <span style="font-weight:300">&amp;</span> Co.</div>
+                    <p class="text-surface-variant opacity-70 max-w-sm mb-8">Professional Chartered Accountants providing elite financial advisory, tax optimization, and regulatory compliance for the modern enterprise.</p>
+                    <div class="flex gap-4">
+                        <a class="w-10 h-10 rounded-full border border-white/10 flex items-center justify-center text-on-primary hover:bg-white/5 transition-colors" href="#">
+                            <span class="material-symbols-outlined text-sm">public</span>
+                        </a>
+                        <a class="w-10 h-10 rounded-full border border-white/10 flex items-center justify-center text-on-primary hover:bg-white/5 transition-colors" href="#">
+                            <span class="material-symbols-outlined text-sm">mail</span>
+                        </a>
+                    </div>
+                </div>
+                <div>
+                    <h5 class="font-label-caps text-label-caps text-on-primary mb-6">Services</h5>
+                    <ul class="space-y-4">
+                        <li><a class="text-surface-variant hover:text-secondary-fixed transition-colors" href="#">Direct Taxation</a></li>
+                        <li><a class="text-surface-variant hover:text-secondary-fixed transition-colors" href="#">Corporate Financial</a></li>
+                        <li><a class="text-surface-variant hover:text-secondary-fixed transition-colors" href="#">Corporate Law</a></li>
+                        <li><a class="text-surface-variant hover:text-secondary-fixed transition-colors" href="#">Auditing & Assurance</a></li>
+                        <li><a class="text-surface-variant hover:text-secondary-fixed transition-colors" href="#">Business Advisory</a></li>
+                        <li><a class="text-surface-variant hover:text-secondary-fixed transition-colors" href="#">Accounting Services</a></li>
+                        <li><a class="text-surface-variant hover:text-secondary-fixed transition-colors" href="#">BPO</a></li>
+                        <li><a class="text-surface-variant hover:text-secondary-fixed transition-colors" href="#">Gujarat Vat & Service Tax</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h5 class="font-label-caps text-label-caps text-on-primary mb-6">Important Links</h5>
+                    <ul class="space-y-4">
+                        <li><a class="text-surface-variant hover:text-secondary-fixed transition-colors" href="#">Knowledge Bank</a></li>
+                        <li><a class="text-surface-variant hover:text-secondary-fixed transition-colors" href="#">Calculators</a></li>
+                        <li><a class="text-surface-variant hover:text-secondary-fixed transition-colors" href="#">Forms & Utilities</a></li>
+                        <li><a class="text-surface-variant hover:text-secondary-fixed transition-colors" href="careers.html">Careers</a></li>
+                        <li><a class="text-surface-variant hover:text-secondary-fixed transition-colors" href="#">Contact Us</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="flex flex-col md:flex-row justify-between items-center gap-6 pt-10 border-t border-white/10">
+                <p class="text-surface-variant text-sm opacity-60">© 2024 Bihari Shah <span style="font-weight:300">&amp;</span> Co. Professional Chartered Accountants. All rights reserved.</p>
+                <div class="flex gap-6">
+                    <a class="text-surface-variant text-sm hover:text-secondary-fixed transition-colors" href="#">Privacy Policy</a>
+                    <a class="text-surface-variant text-sm hover:text-secondary-fixed transition-colors" href="#">Terms of Service</a>
+                    <a class="text-surface-variant text-sm hover:text-secondary-fixed transition-colors" href="#">Compliance</a>
+                    <a class="text-surface-variant text-sm hover:text-secondary-fixed transition-colors" href="#">Sitemap</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+    <script src="assets/js/main.js"></script>
+</body>
+</html>

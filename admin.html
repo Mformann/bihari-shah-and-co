@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html class="light" lang="en">
+<head>
+    <meta charset="utf-8"/>
+    <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+    <title>Admin Portal | Bihari Shah &amp; Co.</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Hanken+Grotesk:wght@700&family=Inter:wght@300;400;600&display=swap" rel="stylesheet"/>
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+    <script>
+      tailwind.config={darkMode:"class",theme:{extend:{"colors":{"on-primary":"#ffffff","secondary":"#006c49","background":"#f8f9ff","surface-container-highest":"#d3e4fe","surface-container-high":"#dce9ff","outline-variant":"#c5c6d0","primary":"#000311","secondary-fixed":"#6ffbbe","on-surface":"#0b1c30","on-surface-variant":"#45464f","surface-variant":"#d3e4fe","on-primary-container":"#7484b3","secondary-container":"#6cf8bb","primary-container":"#071b44","surface-container":"#e5eeff","surface-container-low":"#eff4ff","surface":"#f8f9ff","on-secondary":"#ffffff","error":"#ba1a1a"},"borderRadius":{"DEFAULT":"0.125rem","lg":"0.25rem","xl":"0.5rem","full":"0.75rem"},"spacing":{"container-max":"1280px","section-padding":"120px","margin-mobile":"20px","margin-desktop":"64px","gutter":"24px"},"fontFamily":{"headline-sm":["Playfair Display"],"label-caps":["Hanken Grotesk"],"body-lg":["Inter"],"headline-md":["Playfair Display"],"body-md":["Inter"]},"fontSize":{"headline-sm":["24px",{"lineHeight":"32px","fontWeight":"600"}],"label-caps":["12px",{"lineHeight":"16px","letterSpacing":"0.1em","fontWeight":"700"}],"body-md":["16px",{"lineHeight":"24px","fontWeight":"400"}]}}}}
+    </script>
+    <style>
+        .glass-card{background:rgba(255,255,255,0.8);backdrop-filter:blur(20px);border:1px solid rgba(255,255,255,0.1);box-shadow:0 10px 30px rgba(7,27,68,0.04);}
+        .material-symbols-outlined{font-variation-settings:'FILL' 0,'wght' 400,'GRAD' 0,'opsz' 24;vertical-align:middle;}
+        .fw{font-family:'Inter',sans-serif;font-weight:700;letter-spacing:-0.01em;font-size:18px;}
+        .fw .amp{font-weight:300;}
+    </style>
+</head>
+<body class="bg-surface-container-low text-on-surface font-body-md" style="min-height:100vh;">
+
+<!-- Admin Topbar -->
+<header class="w-full bg-primary border-b border-white/10 z-50">
+    <div class="max-w-container-max mx-auto flex justify-between items-center h-16 px-margin-mobile md:px-margin-desktop">
+        <div class="flex items-center gap-4">
+            <a href="home.html" class="text-on-primary opacity-50 hover:opacity-100 transition-opacity">
+                <span class="material-symbols-outlined">arrow_back</span>
+            </a>
+            <div class="fw text-on-primary text-[16px]">Bihari Shah <span class="amp">&amp;</span> Co. <span class="font-label-caps text-label-caps text-secondary-fixed ml-2">ADMIN PORTAL</span></div>
+        </div>
+        <div class="flex items-center gap-4">
+            <span class="font-label-caps text-label-caps text-on-primary opacity-70">Welcome, Admin</span>
+            <button class="w-9 h-9 rounded-full bg-white/10 flex items-center justify-center text-on-primary hover:bg-white/20 transition-colors">
+                <span class="material-symbols-outlined text-[18px]">person</span>
+            </button>
+        </div>
+    </div>
+</header>
+
+<div class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop py-12">
+    <!-- Login Notice (since this is mock) -->
+    <div class="mb-8 p-4 rounded-xl bg-secondary-container border border-secondary/20 flex items-center gap-4">
+        <span class="material-symbols-outlined text-secondary">info</span>
+        <p class="text-sm text-on-surface-variant">This is a demonstration admin portal. Authentication and data persistence are not yet implemented.</p>
+    </div>
+
+    <!-- Dashboard Header -->
+    <div class="mb-10">
+        <h1 class="font-headline-sm text-headline-sm text-primary mb-2">Administration Dashboard</h1>
+        <p class="text-on-surface-variant">Manage website content, client enquiries, and document repositories.</p>
+    </div>
+
+    <!-- Stats Row -->
+    <div class="grid grid-cols-2 lg:grid-cols-4 gap-gutter mb-10">
+        <div class="glass-card p-6 rounded-xl">
+            <div class="flex items-center gap-3 mb-3">
+                <span class="material-symbols-outlined text-secondary">inbox</span>
+                <span class="font-label-caps text-label-caps text-on-surface-variant">NEW ENQUIRIES</span>
+            </div>
+            <div class="text-3xl font-bold text-primary" style="font-family:'Inter',sans-serif;">14</div>
+            <div class="text-sm text-secondary mt-1">+3 today</div>
+        </div>
+        <div class="glass-card p-6 rounded-xl">
+            <div class="flex items-center gap-3 mb-3">
+                <span class="material-symbols-outlined text-secondary">description</span>
+                <span class="font-label-caps text-label-caps text-on-surface-variant">DOCUMENTS</span>
+            </div>
+            <div class="text-3xl font-bold text-primary" style="font-family:'Inter',sans-serif;">247</div>
+            <div class="text-sm text-on-surface-variant mt-1">Across all categories</div>
+        </div>
+        <div class="glass-card p-6 rounded-xl">
+            <div class="flex items-center gap-3 mb-3">
+                <span class="material-symbols-outlined text-secondary">people</span>
+                <span class="font-label-caps text-label-caps text-on-surface-variant">ACTIVE CLIENTS</span>
+            </div>
+            <div class="text-3xl font-bold text-primary" style="font-family:'Inter',sans-serif;">312</div>
+            <div class="text-sm text-on-surface-variant mt-1">Current FY</div>
+        </div>
+        <div class="glass-card p-6 rounded-xl">
+            <div class="flex items-center gap-3 mb-3">
+                <span class="material-symbols-outlined text-secondary">work</span>
+                <span class="font-label-caps text-label-caps text-on-surface-variant">JOB APPLICATIONS</span>
+            </div>
+            <div class="text-3xl font-bold text-primary" style="font-family:'Inter',sans-serif;">8</div>
+            <div class="text-sm text-secondary mt-1">Awaiting review</div>
+        </div>
+    </div>
+
+    <!-- Admin Sections Grid -->
+    <div class="grid grid-cols-1 lg:grid-cols-3 gap-gutter">
+        <!-- Content Management -->
+        <div class="glass-card p-8 rounded-xl">
+            <h2 class="font-headline-sm text-headline-sm text-primary mb-6 flex items-center gap-3">
+                <span class="material-symbols-outlined text-secondary">edit_note</span> Content
+            </h2>
+            <ul class="space-y-3">
+                <li><a href="#" class="flex items-center gap-3 p-3 rounded-lg hover:bg-surface-container transition-colors text-on-surface"><span class="material-symbols-outlined text-on-surface-variant text-[20px]">article</span> Manage Bulletins</a></li>
+                <li><a href="#" class="flex items-center gap-3 p-3 rounded-lg hover:bg-surface-container transition-colors text-on-surface"><span class="material-symbols-outlined text-on-surface-variant text-[20px]">calculate</span> Calculator Settings</a></li>
+                <li><a href="#" class="flex items-center gap-3 p-3 rounded-lg hover:bg-surface-container transition-colors text-on-surface"><span class="material-symbols-outlined text-on-surface-variant text-[20px]">link</span> Important Links</a></li>
+                <li><a href="#" class="flex items-center gap-3 p-3 rounded-lg hover:bg-surface-container transition-colors text-on-surface"><span class="material-symbols-outlined text-on-surface-variant text-[20px]">upload_file</span> Upload Documents</a></li>
+            </ul>
+        </div>
+
+        <!-- Enquiries -->
+        <div class="glass-card p-8 rounded-xl">
+            <h2 class="font-headline-sm text-headline-sm text-primary mb-6 flex items-center gap-3">
+                <span class="material-symbols-outlined text-secondary">mail</span> Enquiries
+            </h2>
+            <div class="space-y-4">
+                <div class="p-4 rounded-lg bg-surface-container-low border-l-4 border-secondary">
+                    <div class="flex justify-between mb-1"><span class="font-semibold text-sm text-primary">Ravi Khanna</span><span class="text-xs text-on-surface-variant">2h ago</span></div>
+                    <p class="text-sm text-on-surface-variant">Enquiry about GST registration for new business...</p>
+                </div>
+                <div class="p-4 rounded-lg bg-surface-container-low border-l-4 border-secondary">
+                    <div class="flex justify-between mb-1"><span class="font-semibold text-sm text-primary">Priya Desai</span><span class="text-xs text-on-surface-variant">5h ago</span></div>
+                    <p class="text-sm text-on-surface-variant">Need assistance with income tax return filing...</p>
+                </div>
+                <div class="p-4 rounded-lg bg-surface-container-low border-l-4 border-outline-variant">
+                    <div class="flex justify-between mb-1"><span class="font-semibold text-sm text-on-surface-variant">Amit Shah</span><span class="text-xs text-on-surface-variant">1d ago</span></div>
+                    <p class="text-sm text-on-surface-variant">Company incorporation query for startup...</p>
+                </div>
+                <a href="#" class="text-secondary font-label-caps text-label-caps flex items-center gap-2 pt-2">View all 14 <span class="material-symbols-outlined text-[16px]">arrow_forward</span></a>
+            </div>
+        </div>
+
+        <!-- Quick Actions -->
+        <div class="glass-card p-8 rounded-xl">
+            <h2 class="font-headline-sm text-headline-sm text-primary mb-6 flex items-center gap-3">
+                <span class="material-symbols-outlined text-secondary">bolt</span> Quick Actions
+            </h2>
+            <div class="space-y-3">
+                <button class="w-full flex items-center gap-3 p-4 bg-primary text-on-primary rounded-lg hover:opacity-90 transition-all text-left">
+                    <span class="material-symbols-outlined text-[20px]">add</span>
+                    <span class="font-label-caps text-label-caps">Post New Bulletin</span>
+                </button>
+                <button class="w-full flex items-center gap-3 p-4 border border-primary text-primary rounded-lg hover:bg-primary hover:text-on-primary transition-all text-left">
+                    <span class="material-symbols-outlined text-[20px]">upload</span>
+                    <span class="font-label-caps text-label-caps">Upload Form / Act</span>
+                </button>
+                <button class="w-full flex items-center gap-3 p-4 border border-outline-variant text-on-surface-variant rounded-lg hover:bg-surface-container transition-all text-left">
+                    <span class="material-symbols-outlined text-[20px]">settings</span>
+                    <span class="font-label-caps text-label-caps">Site Settings</span>
+                </button>
+                <button class="w-full flex items-center gap-3 p-4 border border-outline-variant text-on-surface-variant rounded-lg hover:bg-surface-container transition-all text-left">
+                    <span class="material-symbols-outlined text-[20px]">logout</span>
+                    <span class="font-label-caps text-label-caps">Sign Out</span>
+                </button>
+            </div>
+        </div>
+    </div>
+</div>
+</body>
+</html>
